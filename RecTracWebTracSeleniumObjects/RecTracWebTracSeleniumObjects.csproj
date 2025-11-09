@@ -1,0 +1,492 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{119ED52F-DED7-45F3-A5BD-B53C1AEC1EDB}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>RecTracWebTracSeleniumObjects</RootNamespace>
+    <AssemblyName>RecTracWebTracSeleniumObjects</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Lavinia|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Lavinia\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <LangVersion>latest</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'qa-selenium-01|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\qa-selenium-01\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <LangVersion>latest</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="SeleniumExtras.WaitHelpers, Version=3.11.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\DotNetSeleniumExtras.WaitHelpers.3.11.0\lib\net45\SeleniumExtras.WaitHelpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="WebDriver, Version=4.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Selenium.WebDriver.4.4.0\lib\net47\WebDriver.dll</HintPath>
+    </Reference>
+    <Reference Include="WebDriver.Support, Version=4.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Selenium.Support.4.4.0\lib\net47\WebDriver.Support.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="InstanceDataModel\DefaultDataValuesConstants.cs" />
+    <Compile Include="InstanceDataModel\ActivityInfo.cs" />
+    <Compile Include="InstanceDataModel\ActivitySectionInfo.cs" />
+    <Compile Include="InstanceDataModel\ActivitySectionsInfo.cs" />
+    <Compile Include="InstanceDataModel\Enrollment.cs" />
+    <Compile Include="InstanceDataModel\Enrollments.cs" />
+    <Compile Include="InstanceDataModel\FacilitiesInfo.cs" />
+    <Compile Include="InstanceDataModel\FacilityInfo.cs" />
+    <Compile Include="InstanceDataModel\FeeInfo.cs" />
+    <Compile Include="InstanceDataModel\FeesInfo.cs" />
+    <Compile Include="InstanceDataModel\GLDistributionRecord.cs" />
+    <Compile Include="InstanceDataModel\GLDistributionRecords.cs" />
+    <Compile Include="InstanceDataModel\HouseholdInfo.cs" />
+    <Compile Include="InstanceDataModel\HouseholdMemberInfo.cs" />
+    <Compile Include="InstanceDataModel\HouseholdMembersInfo.cs" />
+    <Compile Include="InstanceDataModel\HouseholdsInfo.cs" />
+    <Compile Include="InstanceDataModel\InstallmentBillInfo.cs" />
+    <Compile Include="InstanceDataModel\InstallmentBillsInfo.cs" />
+    <Compile Include="InstanceDataModel\InventoryInfo.cs" />
+    <Compile Include="InstanceDataModel\InventoryItemsInfo.cs" />
+    <Compile Include="InstanceDataModel\LeagueInfo.cs" />
+    <Compile Include="InstanceDataModel\LeaguesInfo.cs" />
+    <Compile Include="InstanceDataModel\LockerInfo.cs" />
+    <Compile Include="InstanceDataModel\LockersInfo.cs" />
+    <Compile Include="InstanceDataModel\MembershipInfo.cs" />
+    <Compile Include="InstanceDataModel\MembershipsInfo.cs" />
+    <Compile Include="InstanceDataModel\Modules.cs" />
+    <Compile Include="InstanceDataModel\NotificationInfo.cs" />
+    <Compile Include="InstanceDataModel\NotificationsInfo.cs" />
+    <Compile Include="InstanceDataModel\PayCode.cs" />
+    <Compile Include="InstanceDataModel\PayCodes.cs" />
+    <Compile Include="InstanceDataModel\PaymentMethods.cs" />
+    <Compile Include="InstanceDataModel\Question.cs" />
+    <Compile Include="InstanceDataModel\Questions.cs" />
+    <Compile Include="InstanceDataModel\RecTracCartItems.cs" />
+    <Compile Include="InstanceDataModel\RentalClassInfo.cs" />
+    <Compile Include="InstanceDataModel\RentalItemInfo.cs" />
+    <Compile Include="InstanceDataModel\RentalItemsInfo.cs" />
+    <Compile Include="InstanceDataModel\StaffInfo.cs" />
+    <Compile Include="InstanceDataModel\TeeTimeInfo.cs" />
+    <Compile Include="InstanceDataModel\TeeTimesInfo.cs" />
+    <Compile Include="InstanceDataModel\TestConfig.cs" />
+    <Compile Include="InstanceDataModel\TicketInfo.cs" />
+    <Compile Include="InstanceDataModel\TicketsInfo.cs" />
+    <Compile Include="InstanceDataModel\TrainerInfo.cs" />
+    <Compile Include="InstanceDataModel\TrainersInfo.cs" />
+    <Compile Include="InstanceDataModel\TransactHistoriesInfo.cs" />
+    <Compile Include="InstanceDataModel\TransactHistoryInfo.cs" />
+    <Compile Include="InstanceDataModel\TripInfo.cs" />
+    <Compile Include="InstanceDataModel\TripsInfo.cs" />
+    <Compile Include="InstanceDataModel\UserInfo.cs" />
+    <Compile Include="InstanceDataModel\Visit.cs" />
+    <Compile Include="InstanceDataModel\Visits.cs" />
+    <Compile Include="InstanceDataModel\WaiverSigningMethod.cs" />
+    <Compile Include="InstanceDataModel\WebTracCartItems.cs" />
+    <Compile Include="RecTracActions\FormUIActions.cs" />
+    <Compile Include="RecTracActions\GlobalSalesFeeDialog.cs" />
+    <Compile Include="RecWebPOM\DatabaseCrudToolPage.cs" />
+    <Compile Include="RecWebPOM\DialogGlobalSalesHouseholdMemberSelectionMatrix.cs" />
+    <Compile Include="RecWebPOM\DialogPreviewQuestionsShippedQuestions.cs" />
+    <Compile Include="RecWebPOM\ModuleFormWorkflowTransitionManagement.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RecTracActions\HouseholdActivityInquiryUIActions.cs" />
+    <Compile Include="RecTracActions\ActivitySectionInquiryUIActions.cs" />
+    <Compile Include="RecTracActions\ActivitySectionUIActions.cs" />
+    <Compile Include="RecTracActions\ActivityUIActions.cs" />
+    <Compile Include="RecTracActions\AssetCategoryUIActions.cs" />
+    <Compile Include="RecTracActions\AuthentActions.cs" />
+    <Compile Include="RecTracActions\ChargePendingFeesActions.cs" />
+    <Compile Include="RecTracActions\CommentCodeUIActions.cs" />
+    <Compile Include="RecTracActions\ContractUIActions.cs" />
+    <Compile Include="RecTracActions\CourtUIActions.cs" />
+    <Compile Include="RecTracActions\CrudandCloneItem.cs" />
+    <Compile Include="RecTracActions\CymsStaffUIActions.cs" />
+    <Compile Include="RecTracActions\FormWorkflowActions.cs" />
+    <Compile Include="RecTracActions\FormWorkflowTransitionActions.cs" />
+    <Compile Include="RecTracActions\GlobalSalesContractsActions.cs" />
+    <Compile Include="RecTracActions\GlobalSalesRentalItemUIActions.cs" />
+    <Compile Include="RecTracActions\InstallmentBillingTemplateUIActions.cs" />
+    <Compile Include="RecWebPOM\DialogMaxEnrollmentCount.cs" />
+    <Compile Include="RecWebPOM\DialogSetContract.cs" />
+    <Compile Include="RecTracActions\FacilityClassificationUIActions.cs" />
+    <Compile Include="RecTracActions\FacilityLocationUIActions.cs" />
+    <Compile Include="RecTracActions\FacilityUIActions.cs" />
+    <Compile Include="RecTracActions\FeeManagementUIActions.cs" />
+    <Compile Include="RecTracActions\GlobalSalesActivityUIActions.cs" />
+    <Compile Include="RecTracActions\GlobalSalesCartUIActions.cs" />
+    <Compile Include="RecTracActions\GlobalSalesFacilityUIActions.cs" />
+    <Compile Include="RecTracActions\GlobalSalesPurchaseHistoryUIActions.cs" />
+    <Compile Include="RecTracActions\GlobalSalesStandardPassUIActions.cs" />
+    <Compile Include="RecTracActions\GlobalSalesUIActions.cs" />
+    <Compile Include="RecTracActions\GolfCourseUIActions.cs" />
+    <Compile Include="RecTracActions\HouseholdInquiryUIActions.cs" />
+    <Compile Include="RecTracActions\HouseholdUIActions.cs" />
+    <Compile Include="RecTracActions\IManagementActor.cs" />
+    <Compile Include="RecTracActions\InventoryPostingUIActions.cs" />
+    <Compile Include="RecTracActions\KioskActions.cs" />
+    <Compile Include="RecTracActions\LeagueUIActions.cs" />
+    <Compile Include="RecTracActions\LockerRoomUIActions.cs" />
+    <Compile Include="RecTracActions\LockerUIActions.cs" />
+    <Compile Include="RecTracActions\LockUIActions.cs" />
+    <Compile Include="RecTracActions\MaintracFacilityUIActions.cs" />
+    <Compile Include="RecTracActions\ManagementActor.cs" />
+    <Compile Include="RecTracActions\NotificationActions.cs" />
+    <Compile Include="RecTracActions\PassUIActions.cs" />
+    <Compile Include="RecTracActions\PermissionCodeUIActions.cs" />
+    <Compile Include="RecTracActions\PosInventoryUIActions.cs" />
+    <Compile Include="RecTracActions\ProfileAssignmentUIActions.cs" />
+    <Compile Include="RecTracActions\ProfileUIActions.cs" />
+    <Compile Include="RecTracActions\QuestionsUIActions.cs" />
+    <Compile Include="RecTracActions\RecipeInventoryUIActions.cs" />
+    <Compile Include="RecTracActions\RentalClassUIActions.cs" />
+    <Compile Include="RecTracActions\RentalItemUIActions.cs" />
+    <Compile Include="RecTracActions\RulesUIActions.cs" />
+    <Compile Include="RecTracActions\ServiceItemUIActions.cs" />
+    <Compile Include="RecTracActions\Session.cs" />
+    <Compile Include="RecTracActions\SetUIActions.cs" />
+    <Compile Include="RecTracActions\SlotUIActions.cs" />
+    <Compile Include="RecTracActions\PersonalTrainerUIActions.cs" />
+    <Compile Include="RecTracActions\StaffUIActions.cs" />
+    <Compile Include="RecTracActions\SuperGridUIActions.cs" />
+    <Compile Include="RecTracActions\SystemCodesUIActions.cs" />
+    <Compile Include="RecTracActions\TicketInquiryUIActions.cs" />
+    <Compile Include="RecTracActions\TicketUIActions.cs" />
+    <Compile Include="RecTracActions\TransactionInquiryUIActions.cs" />
+    <Compile Include="RecTracActions\TripUIActions.cs" />
+    <Compile Include="RecTracActions\UserUIActions.cs" />
+    <Compile Include="RecTracActions\Utilities.cs" />
+    <Compile Include="RecTracActions\WebtracGraphicalManagementUIActions.cs" />
+    <Compile Include="RecTracActions\WorkOrderInquiryUIActions.cs" />
+    <Compile Include="RecTracActions\WorkOrderLogUIActions.cs" />
+    <Compile Include="RecWebPOM\AddToCartQuestionsPanel.cs" />
+    <Compile Include="RecWebPOM\Browser.cs" />
+    <Compile Include="RecWebPOM\BrowserWindow.cs" />
+    <Compile Include="RecWebPOM\ChangePendingFeesPage.cs" />
+    <Compile Include="RecWebPOM\DetailWebUsernameUpdate.cs" />
+    <Compile Include="RecWebPOM\DialogByTitle.cs" />
+    <Compile Include="RecWebPOM\DialogDataGridSettings.cs" />
+    <Compile Include="RecWebPOM\DialogDefaultRecordAdd.cs" />
+    <Compile Include="RecWebPOM\DialogFileMaintenanceClone.cs" />
+    <Compile Include="RecWebPOM\DialogGlobaleSalesWaitlist.cs" />
+    <Compile Include="RecWebPOM\DialogGlobalSalesProcessingPrompts.cs" />
+    <Compile Include="RecWebPOM\DialogImport.cs" />
+    <Compile Include="RecWebPOM\DialogInformation.cs" />
+    <Compile Include="RecWebPOM\DialogPermissionOverride.cs" />
+    <Compile Include="RecWebPOM\DialogProcessingPromptsByDayCalendar.cs" />
+    <Compile Include="RecWebPOM\DialogSystemReservations.cs" />
+    <Compile Include="RecWebPOM\GlobalSalesActivityPage.cs" />
+    <Compile Include="RecWebPOM\GlobalSalesCart.cs" />
+    <Compile Include="RecWebPOM\GlobalSalesCartChangeDialog.cs" />
+    <Compile Include="RecWebPOM\GlobalSalesContractsPage.cs" />
+    <Compile Include="RecWebPOM\GlobalSalesFacilityPage.cs" />
+    <Compile Include="RecWebPOM\GlobalSalesPageMain.cs" />
+    <Compile Include="RecWebPOM\GlobalSalesPaymentPage.cs" />
+    <Compile Include="RecWebPOM\GlobalSalesPosServicePage.cs" />
+    <Compile Include="RecWebPOM\GlobalSalesPosTicketPage.cs" />
+    <Compile Include="RecWebPOM\GlobalSalesPurchaseHistoryPage.cs" />
+    <Compile Include="RecWebPOM\GlobalSalesRentalItemPage.cs" />
+    <Compile Include="RecWebPOM\GlobalSalesSelectionMatrix.cs" />
+    <Compile Include="RecWebPOM\GlobalSalesStandardPassPage.cs" />
+    <Compile Include="RecWebPOM\HistoryPurgePage.cs" />
+    <Compile Include="RecWebPOM\HouseholdTransferMergePages.cs" />
+    <Compile Include="RecWebPOM\InquiryDetailActivitySection.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleActivity.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleActivityHistory.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleHouseholdActivitySection.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleActivitySectionRosters.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleActivityVisits.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleCyms.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleFacility.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleFacilityHistoryDetail.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleFacilityLocation.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleFacilityLocationReservations.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleHousehold.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleHouseholdCourt.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleHouseholdFacility.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleHouseholdInventoryItem.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleHouseholdLocker.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleHouseholdPasses.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleHouseholdTicket.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleHouseholdTrainers.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleIncomeExpense.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleInstructor.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleInventory.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleInventoryDetail.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleMembershipItem.cs" />
+    <Compile Include="RecWebPOM\InquiryModulePass.cs" />
+    <Compile Include="RecWebPOM\InquiryModulePassVisit.cs" />
+    <Compile Include="RecWebPOM\InquiryModulePosServiceItem.cs" />
+    <Compile Include="RecWebPOM\InquiryModulePosTicket.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleRentalItem.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleSAFeeGLDistribution.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleTrainerDetail.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleTransaction.cs" />
+    <Compile Include="RecWebPOM\InquiryModuleTrip.cs" />
+    <Compile Include="RecWebPOM\InventoryPostingMain.cs" />
+    <Compile Include="RecWebPOM\InventoryPostingModulePhysicalCount.cs" />
+    <Compile Include="RecWebPOM\InventoryPostingPhysicalCountDetail.cs" />
+    <Compile Include="RecWebPOM\InventoryPostingPostReceivingsPOMatchPage.cs" />
+    <Compile Include="RecWebPOM\KioskHome.cs" />
+    <Compile Include="RecWebPOM\KioskManualIdLookup.cs" />
+    <Compile Include="RecWebPOM\KioskMemberSelect.cs" />
+    <Compile Include="RecWebPOM\ModuleActivityManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleActivitySectionManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleAssetCategory.cs" />
+    <Compile Include="RecWebPOM\ModuleCommentCode.cs" />
+    <Compile Include="RecWebPOM\ModuleCommon.cs" />
+    <Compile Include="RecWebPOM\ModuleContractManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleCourtManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleCymsStaffManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleFacilityClassManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleFacilityLocationManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleFacilityManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleFeeManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleFormManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleFormWorkflowManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleGolfCourse.cs" />
+    <Compile Include="RecWebPOM\ModuleHouseholdManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleInstallmentBillingTemplate.cs" />
+    <Compile Include="RecWebPOM\ModuleInstallmentBillingUpdate.cs" />
+    <Compile Include="RecWebPOM\ModuleInventory.cs" />
+    <Compile Include="RecWebPOM\ModuleLeague.cs" />
+    <Compile Include="RecWebPOM\ModuleLock.cs" />
+    <Compile Include="RecWebPOM\ModuleLocker.cs" />
+    <Compile Include="RecWebPOM\ModuleLockerRoom.cs" />
+    <Compile Include="RecWebPOM\ModuleMaintracFacility.cs" />
+    <Compile Include="RecWebPOM\ModulePassManagement.cs" />
+    <Compile Include="RecWebPOM\ModulePermissionCodeManagement.cs" />
+    <Compile Include="RecWebPOM\ModulePosTicketManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleProfileAssignments.cs" />
+    <Compile Include="RecWebPOM\ModuleProfileManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleQuestionManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleRentalClass.cs" />
+    <Compile Include="RecWebPOM\ModuleRentalItem.cs" />
+    <Compile Include="RecWebPOM\ModuleRuleManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleServiceItemManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleSetManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleSlotManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleStaffManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleSystemCode.cs" />
+    <Compile Include="RecWebPOM\ModuleTripManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleUserManagement.cs" />
+    <Compile Include="RecWebPOM\ModuleWebtracGraphicalManagement.cs" />
+    <Compile Include="RecWebPOM\NotificationPanel.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\Button.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\Canvas.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\Checkbox.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\DatePicker.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\DatePickerMulti.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\DatePickers.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\Dialog.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\Element.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\Elements.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\FilterMultiSelect.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\FilterType.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\Group.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\IModule.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\IUpdatePanel.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\ModalPanel.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\PickListElement.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\Select.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\SelectAggregate.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\SelectMulti.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\Table.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\Tables.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\Textbox.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\Textboxes.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\WebtracLegacyDatePicker.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\WebtracModernDatePicker.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\WebTracSelectAggregate.cs" />
+    <Compile Include="RecWebPOM\PageHome.cs" />
+    <Compile Include="RecWebPOM\PageLogin.cs" />
+    <Compile Include="RecWebPOM\PanelPurchase.cs" />
+    <Compile Include="RecWebPOM\PanelUserDetails.cs" />
+    <Compile Include="RecWebPOM\PlayersPicklist.cs" />
+    <Compile Include="RecWebPOM\QuickFixProcessorPage.cs" />
+    <Compile Include="RecWebPOM\SessionManagementPage.cs" />
+    <Compile Include="RecWebPOM\SuperGridCourtMemberDetailPage.cs" />
+    <Compile Include="RecWebPOM\SuperGridPage.cs" />
+    <Compile Include="RecWebPOM\UpdateModalProcessingPromptsByDayCalendar.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelActivity.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelActivitySection.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelAssetCategory.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelCommentCode.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelContract.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelCourt.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelCymsStaff.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelFacility.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelFacilityClass.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelFacilityLocation.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelFee.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelFeeProcessingPrompt.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelForm.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelFormWorkflow.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelFormWorkflowTransition.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelGolfCourse.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelHousehold.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelInstallmentBillingTemplate.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelLeague.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelLock.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelLocker.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelLockerRoom.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelMaintracFacililty.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelPass.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelPermissionCOde.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelPosInventory.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelPosTicket.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelProfile.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelProfileIdSwipe.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelProfilePayment.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelQuestions.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelRentalClass.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelRentalItem.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelRules.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelsCommonButtons.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelServiceItem.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelSet.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelSlotManagement.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelStaff.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelSystemCode.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelTrainerFacilityPurposeUpdate.cs" />
+    <Compile Include="RecWebPOM\UpdatePanelTrip.cs" />
+    <Compile Include="RecWebPOM\UpdateProfileKiosk.cs" />
+    <Compile Include="RecWebPOM\OnScreenElements\WebtracModernSelect.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernAccountSettings.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernActivityQuickEnroll.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernActivitySearchPage.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernCourtSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernFacilitySearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernFamilyMemberSelection.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernFamilyMemberSelectionOnCheckout.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernFeesOnCheckoutProcess.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernInventorySearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernLeagueSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernLockerSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernLogin WarningActiveSessionAlert.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernLogin.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernMembershipSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernPageCommon.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernPreAddToCart.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernProcessingPromptsandQuestions.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernRentalSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernSearchShared.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernShoppingCartAndCheckout.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernTrainerSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernTransactionComplete.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernTripSearchPage.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracModernVenueTicketResults.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracPurchaseOptionsModern.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebTracTeeTimeSearchPageModern.cs" />
+    <Compile Include="RecWebPOM\WebTracPageImplementationsModern\WebtracTicketSearchPageModern.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebtracLeagueSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracAccountSettings.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebtracActivitySearchPage.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracCourtSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracFacilitySearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracFamilyMemberSelectionOnCheckout.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracFeesOnCheckoutProcess.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracInventorySearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracLockerSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracLogin.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracMembershipSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracPageCommon.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracPreAddToCart.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracProcessingPromptsandQuestions.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracPurchaseOptions.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracRentalSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebtracSearchShared.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebtracShoppingCartAndCheckout.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracTeeTimeSearchPage.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebtracTicketSearchPage.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracTrainerSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebTracTransactionComplete.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebtracTripSearchPage.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\IWebtracVenueTicketResults.cs" />
+    <Compile Include="RecWebPOM\WebTracPageInterfaces\WebTracLockerSearchPage.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\EnumSearchItems.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracAccountSettings.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracActivitySearchPage.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracCourtSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracFacilitySearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracFamilyMemberSelectionOnCheckout.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracInventorySearchPage.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracLeagueSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracLogin.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracMembershipSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracPageCommon.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracPreAddToCart.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracProcessingPromptsandQuestions.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracPurchaseOptions.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracRentalSearchPage.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebtracSearchShared.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebtracShoppingCartAndCheckout.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracTeeTimeSearchPage.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebtracTicketSearchPage.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracTrainerSearch.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebTracTRansactionComplete.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebtracTripSearchPage.cs" />
+    <Compile Include="RecWebPOM\WebTracPages\WebtracVenueTicketResults.cs" />
+    <Compile Include="RecWebPOM\WorkLogInquiryPage.cs" />
+    <Compile Include="RecWebPOM\WorkOrderInquiryPage.cs" />
+    <Compile Include="RecWebPOM\WorkOrderLogPage.cs" />
+    <Compile Include="WebLoadPOM\LoginPanel.cs" />
+    <Compile Include="WebLoadPOM\PageMain.cs" />
+    <Compile Include="WebTracActions\WebTracAuthActions.cs" />
+    <Compile Include="WebTracActions\WebtracCheckoutUIActions.cs" />
+    <Compile Include="WebTracActions\WebtracSearchActions.cs" />
+    <Compile Include="WebTracActions\WebtracVenueTicketResultsUIActions.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RecTracAutoHelpers\RecTracAutoHelpers.csproj">
+      <Project>{56519b7d-9d02-4748-89c9-977139d98b8d}</Project>
+      <Name>RecTracAutoHelpers</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

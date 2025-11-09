@@ -1,0 +1,109 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32510.428
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecTracWebTracUITests", "RecTracWebTracUITests\RecTracWebTracUITests.csproj", "{BF64CF43-FA27-4DFC-94E8-736B09A40E24}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{2F7A70B7-6BD3-4F21-8557-DBCEE35371B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Resulter", "Resulter\Resulter.csproj", "{0038DA95-6223-4EC9-BD6C-F92153292DC6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecTracAutoHelpers", "RecTracAutoHelpers\RecTracAutoHelpers.csproj", "{56519B7D-9D02-4748-89C9-977139D98B8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecTracDataSetup", "RecTracDataSetup\RecTracDataSetup.csproj", "{1C777BA6-F794-4C2A-9B3A-173D5D08F682}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecTracWebTracSeleniumObjects", "RecTracWebTracSeleniumObjects\RecTracWebTracSeleniumObjects.csproj", "{119ED52F-DED7-45F3-A5BD-B53C1AEC1EDB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XResultsReporter", "XResultsReporter\XResultsReporter.csproj", "{39ADF3BC-6EA3-4C22-BE13-014DEF9D36AE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Lavinia|Any CPU = Lavinia|Any CPU
+		qa-selenium-01|Any CPU = qa-selenium-01|Any CPU
+		Release|Any CPU = Release|Any CPU
+		RonS|Any CPU = RonS|Any CPU
+		StephanieDevTests|Any CPU = StephanieDevTests|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.Lavinia|Any CPU.ActiveCfg = Lavinia|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.Lavinia|Any CPU.Build.0 = Lavinia|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.qa-selenium-01|Any CPU.ActiveCfg = qa-selenium-01|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.qa-selenium-01|Any CPU.Build.0 = qa-selenium-01|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.RonS|Any CPU.ActiveCfg = RonS|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.RonS|Any CPU.Build.0 = RonS|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.StephanieDevTests|Any CPU.ActiveCfg = StephanieDevTests|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.StephanieDevTests|Any CPU.Build.0 = StephanieDevTests|Any CPU
+		{0038DA95-6223-4EC9-BD6C-F92153292DC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0038DA95-6223-4EC9-BD6C-F92153292DC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0038DA95-6223-4EC9-BD6C-F92153292DC6}.Lavinia|Any CPU.ActiveCfg = Lavinia|Any CPU
+		{0038DA95-6223-4EC9-BD6C-F92153292DC6}.Lavinia|Any CPU.Build.0 = Lavinia|Any CPU
+		{0038DA95-6223-4EC9-BD6C-F92153292DC6}.qa-selenium-01|Any CPU.ActiveCfg = qa-selenium-01|Any CPU
+		{0038DA95-6223-4EC9-BD6C-F92153292DC6}.qa-selenium-01|Any CPU.Build.0 = qa-selenium-01|Any CPU
+		{0038DA95-6223-4EC9-BD6C-F92153292DC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0038DA95-6223-4EC9-BD6C-F92153292DC6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0038DA95-6223-4EC9-BD6C-F92153292DC6}.RonS|Any CPU.ActiveCfg = Release|Any CPU
+		{0038DA95-6223-4EC9-BD6C-F92153292DC6}.RonS|Any CPU.Build.0 = Release|Any CPU
+		{0038DA95-6223-4EC9-BD6C-F92153292DC6}.StephanieDevTests|Any CPU.ActiveCfg = Debug|Any CPU
+		{0038DA95-6223-4EC9-BD6C-F92153292DC6}.StephanieDevTests|Any CPU.Build.0 = Debug|Any CPU
+		{56519B7D-9D02-4748-89C9-977139D98B8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56519B7D-9D02-4748-89C9-977139D98B8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56519B7D-9D02-4748-89C9-977139D98B8D}.Lavinia|Any CPU.ActiveCfg = Lavinia|Any CPU
+		{56519B7D-9D02-4748-89C9-977139D98B8D}.Lavinia|Any CPU.Build.0 = Lavinia|Any CPU
+		{56519B7D-9D02-4748-89C9-977139D98B8D}.qa-selenium-01|Any CPU.ActiveCfg = qa-selenium-01|Any CPU
+		{56519B7D-9D02-4748-89C9-977139D98B8D}.qa-selenium-01|Any CPU.Build.0 = qa-selenium-01|Any CPU
+		{56519B7D-9D02-4748-89C9-977139D98B8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56519B7D-9D02-4748-89C9-977139D98B8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{56519B7D-9D02-4748-89C9-977139D98B8D}.RonS|Any CPU.ActiveCfg = Release|Any CPU
+		{56519B7D-9D02-4748-89C9-977139D98B8D}.RonS|Any CPU.Build.0 = Release|Any CPU
+		{56519B7D-9D02-4748-89C9-977139D98B8D}.StephanieDevTests|Any CPU.ActiveCfg = Debug|Any CPU
+		{56519B7D-9D02-4748-89C9-977139D98B8D}.StephanieDevTests|Any CPU.Build.0 = Debug|Any CPU
+		{1C777BA6-F794-4C2A-9B3A-173D5D08F682}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C777BA6-F794-4C2A-9B3A-173D5D08F682}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C777BA6-F794-4C2A-9B3A-173D5D08F682}.Lavinia|Any CPU.ActiveCfg = Lavinia|Any CPU
+		{1C777BA6-F794-4C2A-9B3A-173D5D08F682}.Lavinia|Any CPU.Build.0 = Lavinia|Any CPU
+		{1C777BA6-F794-4C2A-9B3A-173D5D08F682}.qa-selenium-01|Any CPU.ActiveCfg = qa-selenium-01|Any CPU
+		{1C777BA6-F794-4C2A-9B3A-173D5D08F682}.qa-selenium-01|Any CPU.Build.0 = qa-selenium-01|Any CPU
+		{1C777BA6-F794-4C2A-9B3A-173D5D08F682}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C777BA6-F794-4C2A-9B3A-173D5D08F682}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1C777BA6-F794-4C2A-9B3A-173D5D08F682}.RonS|Any CPU.ActiveCfg = Release|Any CPU
+		{1C777BA6-F794-4C2A-9B3A-173D5D08F682}.RonS|Any CPU.Build.0 = Release|Any CPU
+		{1C777BA6-F794-4C2A-9B3A-173D5D08F682}.StephanieDevTests|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C777BA6-F794-4C2A-9B3A-173D5D08F682}.StephanieDevTests|Any CPU.Build.0 = Debug|Any CPU
+		{119ED52F-DED7-45F3-A5BD-B53C1AEC1EDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{119ED52F-DED7-45F3-A5BD-B53C1AEC1EDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{119ED52F-DED7-45F3-A5BD-B53C1AEC1EDB}.Lavinia|Any CPU.ActiveCfg = Lavinia|Any CPU
+		{119ED52F-DED7-45F3-A5BD-B53C1AEC1EDB}.Lavinia|Any CPU.Build.0 = Lavinia|Any CPU
+		{119ED52F-DED7-45F3-A5BD-B53C1AEC1EDB}.qa-selenium-01|Any CPU.ActiveCfg = qa-selenium-01|Any CPU
+		{119ED52F-DED7-45F3-A5BD-B53C1AEC1EDB}.qa-selenium-01|Any CPU.Build.0 = qa-selenium-01|Any CPU
+		{119ED52F-DED7-45F3-A5BD-B53C1AEC1EDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{119ED52F-DED7-45F3-A5BD-B53C1AEC1EDB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{119ED52F-DED7-45F3-A5BD-B53C1AEC1EDB}.RonS|Any CPU.ActiveCfg = Release|Any CPU
+		{119ED52F-DED7-45F3-A5BD-B53C1AEC1EDB}.RonS|Any CPU.Build.0 = Release|Any CPU
+		{119ED52F-DED7-45F3-A5BD-B53C1AEC1EDB}.StephanieDevTests|Any CPU.ActiveCfg = Debug|Any CPU
+		{119ED52F-DED7-45F3-A5BD-B53C1AEC1EDB}.StephanieDevTests|Any CPU.Build.0 = Debug|Any CPU
+		{39ADF3BC-6EA3-4C22-BE13-014DEF9D36AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39ADF3BC-6EA3-4C22-BE13-014DEF9D36AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39ADF3BC-6EA3-4C22-BE13-014DEF9D36AE}.Lavinia|Any CPU.ActiveCfg = Debug|Any CPU
+		{39ADF3BC-6EA3-4C22-BE13-014DEF9D36AE}.Lavinia|Any CPU.Build.0 = Debug|Any CPU
+		{39ADF3BC-6EA3-4C22-BE13-014DEF9D36AE}.qa-selenium-01|Any CPU.ActiveCfg = Debug|Any CPU
+		{39ADF3BC-6EA3-4C22-BE13-014DEF9D36AE}.qa-selenium-01|Any CPU.Build.0 = Debug|Any CPU
+		{39ADF3BC-6EA3-4C22-BE13-014DEF9D36AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39ADF3BC-6EA3-4C22-BE13-014DEF9D36AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39ADF3BC-6EA3-4C22-BE13-014DEF9D36AE}.RonS|Any CPU.ActiveCfg = Release|Any CPU
+		{39ADF3BC-6EA3-4C22-BE13-014DEF9D36AE}.RonS|Any CPU.Build.0 = Release|Any CPU
+		{39ADF3BC-6EA3-4C22-BE13-014DEF9D36AE}.StephanieDevTests|Any CPU.ActiveCfg = Debug|Any CPU
+		{39ADF3BC-6EA3-4C22-BE13-014DEF9D36AE}.StephanieDevTests|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E83C9D99-6C4A-47C5-A12D-A5E0B461A1A6}
+	EndGlobalSection
+EndGlobal

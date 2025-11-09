@@ -1,0 +1,39 @@
+RunFlag,Item,UpdatePanel,Module,Actions,TestRailID
+N,Form Management,UpdatePanelForm,ModuleFormManagement,FormUIActions,2745
+N,Form Workflow Transition Management,UpdatePanelFormWorkflowTransition,ModuleFormWorkflowTransitionManagement,FormWorkflowTransitionActions,2748
+N,Form Workflow Management,UpdatePanelFormWorkflow,ModuleFormWorkflowManagement,FormWorkflowActions,2746
+N,Installment Billing Template,UpdatePanelInstallmentBillingTemplate,ModuleInstallmentBillingTemplate,InstallmentBillingTemplateUIActions,2726
+N,Contract Item,UpdatePanelContract,ModuleContractManagement,ContractUIActions,2688
+N,Set Item,UpdatePanelSet,ModuleSetManagement,SetUIActions,1286
+N,Comment Code,UpdatePanelCommentCode,ModuleCommentCode,CommentCodeUIActions,1287
+N,Rental Item,UpdatePanelRentalItem,ModuleRentalItem,RentalItemUIActions,1288
+Y,Rental Class,UpdatePanelRentalClass,ModuleRentalClass,RentalClassUIActions,1289
+Y,Rule,UpdatePanelRules,ModuleRuleManagement,RulesUIActions,1290
+Y,League Item,UpdatePanelLeague,ModuleLeague,LeagueUIActions,1291
+Y,Court Item (facility),UpdatePanelCourt,ModuleCourtManagement,CourtUIActions,1292
+N,Cyms Staff Item,UpdatePanelCymsStaff,ModuleCymsStaffManagement,CymsStaffUIActions,1293
+N,Question Item, UpdatePanelQuestions, ModuleQuestionManagement, QuestionsUIActions,1294
+N,Permissions Code Item, UpdatePanelPermissionCode, ModulePermissionCodeManagement, PermissionCodeUIActions,1295
+N,Locker Item, UpdatePanelLocker, ModuleLocker, LockerUIActions,1297
+N,Asset Category Item, UpdatePanelAssetCategory, ModuleAssetCategory, AssetCategoryUIActions,1298
+N,Staff Item, UpdatePanelStaff,  ModuleStaffManagement, StaffUIActions,1299
+N,Service Item (POS), UpdatePanelServiceItem, ModuleServiceItemManagement, ServiceItemUIActions,1300
+N,Inventory (POS), UpdatePanelPosInventory, ModuleInventory, PosInventoryUIActions,1301
+N,System Code, UpdatePanelSystemCode,  ModuleSystemCode, SystemCodesUIActions,1302
+N,Locker Room, UpdatePanelLockerRoom,  ModuleLockerRoom, LockerRoomUIActions,1303
+N,Pass, UpdatePanelPass,  ModulePassManagement, PassUIActions,1304
+N,Facility, UpdatePanelFacility,  ModuleFacilityManagement, FacilityUIActions,1305
+N,Trip, UpdatePanelTrip,  ModuleTripManagement, TripUIActions,1306
+N,Activity Section, UpdatePanelActivitySection, ModuleActivitySectionManagement, ActivitySectionUIActions,1307
+N,Activity, UpdatePanelActivity,ModuleActivityManagement, ActivityUIActions,1308
+N,Lock, UpdatePanelLock,  ModuleLock, LockUIActions,1309
+N,Household, UpdatePanelHousehold, ModuleHouseholdManagement, HouseholdUIActions,1310
+N,Ticket, UpdatePanelPosTicket,  ModulePosTicketManagement, TicketUIActions,1311
+N,Maintrac Facility Item, UpdatePanelMaintracFacililty, ModuleMaintracFacility, MaintracFacilityUIActions,1312
+N,Golf Course, UpdatePanelGolfCourse, ModuleGolfCourse, GolfCourseUIActions,1313
+N,Profile, UpdatePanelProfile,  ModuleProfileManagement, ProfileUIActions,1314
+N,Fee, UpdatePanelFee, ModuleFeeManagement, FeeManagementUIActions,1315
+N,Personal Trainer,UpdatePanelStaff,ModuleStaffManagement,PersonalTrainerUIActions,2277
+N,Facility Class,UpdatePanelFacilityClass,ModuleFacilityClassManagement,FacilityClassificationUIActions,2279
+N,Facility Location,UpdatePanelFacilityLocation,ModuleFacilityLocationManagement,FacilityLocationUIActions,2280
+N,Inventory (Recipe), UpdatePanelPosInventory, ModuleInventory,PosInventoryUIActions,2284

@@ -1,0 +1,45 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29230.47
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Help", "Help", "{27EBAABB-BA7C-4FBE-AD96-D139FE5103D5}"
+	ProjectSection(SolutionItems) = preProject
+		Help\RecTracSelenium.chm = Help\RecTracSelenium.chm
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecTracWebTracUITests", "RecTracWebTracUITests\RecTracWebTracUITests.csproj", "{BF64CF43-FA27-4DFC-94E8-736B09A40E24}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+<<<<<<< HEAD
+		WF59|Any CPU = WF59|Any CPU
+=======
+		StephanieLocal|Any CPU = StephanieLocal|Any CPU
+>>>>>>> master
+		WFDELL07|Any CPU = WFDELL07|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.Release|Any CPU.Build.0 = Release|Any CPU
+<<<<<<< HEAD
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.WF59|Any CPU.ActiveCfg = WF59|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.WF59|Any CPU.Build.0 = WF59|Any CPU
+=======
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.StephanieLocal|Any CPU.ActiveCfg = StephanieLocal|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.StephanieLocal|Any CPU.Build.0 = StephanieLocal|Any CPU
+>>>>>>> master
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.WFDELL07|Any CPU.ActiveCfg = WFDELL07|Any CPU
+		{BF64CF43-FA27-4DFC-94E8-736B09A40E24}.WFDELL07|Any CPU.Build.0 = WFDELL07|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E83C9D99-6C4A-47C5-A12D-A5E0B461A1A6}
+	EndGlobalSection
+EndGlobal
